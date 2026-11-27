@@ -1,8 +1,6 @@
 name: Download Statistics
 on:
-  schedule:
-    - cron: '0 9 1 * *'  # Monthly, 1st at 09:00 UTC
-  workflow_dispatch:
+  workflow_dispatch: 
 
 jobs:
   download-stats:
